@@ -1,0 +1,35 @@
+{
+  "rows": 7043,
+  "test_rows": 1409,
+  "positive_rate": 0.2653698707936959,
+  "split": "60% train / 20% validation / 20% test; refit on 80% development",
+  "threshold": 0.5,
+  "catboost_test": {
+    "pr_auc": 0.6661892343311316,
+    "roc_auc": 0.8450450799555659,
+    "precision": 0.6655405405405406,
+    "recall": 0.5267379679144385,
+    "f1": 0.5880597014925373
+  },
+  "logistic_test": {
+    "pr_auc": 0.6315400974230942,
+    "roc_auc": 0.8408483815133431,
+    "precision": 0.6498422712933754,
+    "recall": 0.5508021390374331,
+    "f1": 0.5962373371924746
+  },
+  "logistic_validation": {
+    "pr_auc": 0.640376055258054,
+    "roc_auc": 0.8362293006794286,
+    "precision": 0.6688311688311688,
+    "recall": 0.5508021390374331,
+    "f1": 0.6041055718475073
+  },
+  "best_validation_pr_auc": 0.6523668590234818,
+  "parameters": {
+    "iterations": 350,
+    "depth": 4,
+    "learning_rate": 0.027384761347597136,
+    "l2_leaf_reg": 10.661761457749352
+  }
+}
